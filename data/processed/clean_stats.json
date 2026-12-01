@@ -58,22 +58,22 @@
       "maison": 8419
     },
     "clean": {
-      "appartement": 194570,
-      "maison": 8419
+      "appartement": 195800,
+      "maison": 8465
     }
   },
-  "n_complet": 189122,
-  "n_clean": 202989,
+  "n_complet": 190350,
+  "n_clean": 204265,
   "groupes": {
-    "n": 32951,
-    "taille_moyenne": 6.16,
-    "taille_max": 479,
+    "n": 33015,
+    "taille_moyenne": 6.19,
+    "taille_max": 480,
     "pct_lignes_groupe_2plus": 95.7
   },
   "derniere_maj_incrementale": {
-    "date": "2026-11-13T13:49:59+00:00",
-    "n_telecharges": 181,
-    "n_nettoyes": 158,
-    "n_existants_remplaces_ou_retires": 158
+    "date": "2026-12-01T20:40:16+00:00",
+    "n_telecharges": 2683,
+    "n_nettoyes": 1978,
+    "n_existants_remplaces_ou_retires": 702
   }
 }
